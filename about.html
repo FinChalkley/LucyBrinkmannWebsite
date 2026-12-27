@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Lucy Brinkmann Celebrant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-pink">
+<div class="page">
+
+  <header class="banner">
+    <!-- Replace with: <img class="photo" src="images/about-banner.jpg" alt=""> -->
+    <a class="circle logo" href="index.html">Logo</a>
+    <span>Banner image</span>
+      <details class="menu">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <nav>
+          <a href="about.html">About</a>
+          <details>
+            <summary>Ceremonies ▾</summary>
+            <a href="weddings.html">Weddings &amp; renewals</a>
+            <a href="funerals.html">Funerals &amp; memorials</a>
+            <a href="naming.html">Welcoming &amp; renaming</a>
+            <a href="pets.html">Pets &amp; more</a>
+          </details>
+          <a href="blog.html">Blog &amp; press</a>
+          <a href="contact.html">Get in touch</a>
+          <a href="client-space.html">Client space</a>
+        </nav>
+      </details>
+  </header>
+
+  <main>
+    <h1 class="band">About</h1>
+    <section class="welcome">
+      <!-- Swap each span for <img class="bubble" src="..." alt="..."> -->
+      <div class="bubbles"><span class="bubble">Image</span><span class="bubble">Image</span><span class="bubble">Image</span></div>
+      <div class="hello"><p>Hi I’m Lucy,</p><p>Intro text</p></div>
+    </section>
+
+    <section class="about-grid">
+      <div>
+      <div class="acc colour-acc">
+        <details name="about" class="blue"><summary>About me</summary><p>Text to come.</p></details>
+        <details name="about" class="green"><summary>About you</summary><p>Text to come.</p></details>
+        <details name="about" class="yellow"><summary>About everybody</summary><p>Text to come.</p></details>
+      </div>
+      <div class="story">
+        <p>I love nectarines, they’re delicious. I’m not so keen on peaches. Nothing against peaches, they’re just not to my taste.</p>
+        <p>That’s not a very reliable way to decide if I’m best for your ceremony, but it illustrates that everyone’s taste is slightly different, and that’s OK.</p>
+        <p>If you have a sneaky feeling I might be right for you, please get in touch for an initial chat. If you’re not sure, trust your taste, I won’t be offended. You’re a peach! Find your delicious with someone else. x</p>
+      </div>
+      </div>
+
+      <svg class="venn" viewBox="0 0 300 300" role="img" aria-label="Venn diagram: You, Me and Everybody overlap to make your bespoke ceremony full of love and individuality">
+        <defs>
+          <filter id="sketch" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="4"/>
+            <feDisplacementMap in="SourceGraphic" scale="5"/>
+          </filter>
+          <clipPath id="you"><circle cx="150" cy="68" r="60"/></clipPath>
+          <clipPath id="all"><circle cx="110" cy="135" r="60"/></clipPath>
+        </defs>
+        <g filter="url(#sketch)">
+          <g stroke="#345" stroke-width="1.5" fill-opacity=".55">
+            <circle cx="150" cy="68" r="60" fill="#80d364"/>
+            <circle cx="110" cy="135" r="60" fill="#ffdb4d"/>
+            <circle cx="190" cy="135" r="60" fill="#6699ff"/>
+          </g>
+          <g clip-path="url(#you)"><g clip-path="url(#all)"><circle cx="190" cy="135" r="60" fill="#ff99cc"/></g></g>
+          <path d="M175 228 C172 200 178 185 162 170 S160 135 151 118 M145 130 L151 117 L159 128" fill="none" stroke="#123" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <g text-anchor="middle" font-size="16" fill="#123">
+          <text x="150" y="45">You</text><text x="80" y="155">Everybody</text><text x="221" y="155">Me</text>
+        </g>
+        <g text-anchor="middle" class="note">
+          <text x="175" y="248">Your bespoke</text><text x="175" y="265">ceremony full of</text><text x="175" y="282">love and individuality</text>
+        </g>
+      </svg>
+    </section>
+
+    <div class="cta">
+      <a href="blog.html">Read the blog</a>
+      <a href="contact.html">Contact Lucy</a>
+    </div>
+  </main>
+
+  <footer>
+    <address>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:hello@lucybrinkmanncelebrant.com">hello@lucybrinkmanncelebrant.com</a>
+      <a href="tel:+447956920411">07956 920411</a>
+    </address>
+    <div>
+      <a class="circle" href="#">Dir logo 1</a>
+      <a class="circle" href="#">Dir logo 2</a>
+      <a class="circle" href="#">CC logo</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
