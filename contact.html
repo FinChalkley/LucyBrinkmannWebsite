@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get in touch | Lucy Brinkmann Celebrant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-blue">
+<div class="page">
+
+  <header class="banner">
+    <!-- Replace with: <img class="photo" src="images/contact-banner.jpg" alt=""> -->
+    <a class="circle logo" href="index.html">Logo</a>
+    <span>Banner image</span>
+      <details class="menu">
+        <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+        <nav>
+          <a href="about.html">About</a>
+          <details>
+            <summary>Ceremonies ▾</summary>
+            <a href="weddings.html">Weddings &amp; renewals</a>
+            <a href="funerals.html">Funerals &amp; memorials</a>
+            <a href="naming.html">Welcoming &amp; renaming</a>
+            <a href="pets.html">Pets &amp; more</a>
+          </details>
+          <a href="blog.html">Blog &amp; press</a>
+          <a href="contact.html">Get in touch</a>
+        </nav>
+      </details>
+  </header>
+
+  <main>
+    <h1 class="band">Ready to enquire?</h1>
+
+    <div class="enquiry-intro">
+      <p>You’ve had a good look around and you feel I could be a good option for your ceremony. Great, I’m so pleased.</p>
+      <p>Now it’s time to use the form below to check if my diary is free and book a no obligation chat.</p>
+    </div>
+
+    <section class="enquiry">
+      <h2>Send me a message</h2>
+      <!-- Replace YOUR_FORM_ID with the ID from the business owner's Formspree account -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New website enquiry">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+
+        <label>Your name(s) and pronouns*
+          <input type="text" name="name" required></label>
+        <label>Your date*
+          <input type="text" name="date" placeholder="Approximate week/month is fine" required></label>
+        <label>Your ceremony*
+          <select name="ceremony" required>
+            <option value="">Select</option>
+            <option>Wedding / vow renewal</option>
+            <option>Funeral / memorial</option>
+            <option>Naming / renaming</option>
+            <option>Pet memorial</option>
+            <option>Other</option>
+          </select></label>
+        <label>Your email address(es)*
+          <input type="email" name="email" multiple autocomplete="email" required></label>
+        <label>Your phone number(s)*
+          <input type="text" name="phone" inputmode="tel" autocomplete="tel" placeholder="If you prefer a text, say so below" required></label>
+        <label>A little message...
+          <textarea name="message" rows="4" placeholder="Share as much or as little as you’d like to get the conversation started..."></textarea></label>
+
+        <p class="consent">By submitting this form, you agree to be contacted regarding your enquiry.</p>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <div class="after-form">
+      <p class="spam">Please check your spam folder if you’re waiting on my reply!</p>
+      <p class="reply">I’ll respond to your enquiry within 48 hours. I’ll offer a time to chat more about your ceremony, which you are welcome to take up obligation free!</p>
+    </div>
+  </main>
+
+  <footer>
+    <address>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:hello@lucybrinkmanncelebrant.com">hello@lucybrinkmanncelebrant.com</a>
+      <a href="tel:+447956920411">07956 920411</a>
+    </address>
+    <div>
+      <a class="circle" href="#">Dir logo 1</a>
+      <a class="circle" href="#">Dir logo 2</a>
+      <a class="circle" href="#">CC logo</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

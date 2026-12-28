@@ -6,17 +6,19 @@
   <title>Lucy Brinkmann Celebrant</title>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
 <div class="page">
 
   <header class="hero">
+    <a class="circle logo" href="index.html">Logo</a>
+    <div class="panel"></div>
     <div class="headshot">
-      <!-- Replace with: <img class="photo" src="images/headshot.jpg" alt="Lucy Brinkmann"> -->
-      <a class="circle logo" href="index.html">Logo</a>
+      <!-- Replace the text with: <img class="photo" src="images/headshot.jpg" alt="Lucy Brinkmann"> -->
       <span>Headshot image</span>
     </div>
-    <div class="title">
+    <h1>Lucy<br>Brinkmann</h1>
       <details class="menu">
         <summary aria-label="Menu"><i></i><i></i><i></i></summary>
         <nav>
@@ -30,11 +32,8 @@
           </details>
           <a href="blog.html">Blog &amp; press</a>
           <a href="contact.html">Get in touch</a>
-          <a href="client-space.html">Client space</a>
         </nav>
       </details>
-      <h1>Lucy<br>Brinkmann</h1>
-    </div>
   </header>
 
   <main>
@@ -50,7 +49,7 @@
       </a>
       <a class="card blue" href="funerals.html">
         <div class="inner">
-          <div class="front"><span class="circle">Logo</span><h2>Funerals, memorials<br>&amp;<br>celebrations of life</h2></div><!--  -->
+          <div class="front"><span class="circle">Logo</span><h2>Funerals, memorials<br>&amp;<br>celebrations of life</h2></div>
           <div class="back">Memorial image</div>
         </div>
       </a>
@@ -73,23 +72,30 @@
         <a class="pink" href="about.html">About</a>
         <a class="navy" href="contact.html">Get in touch</a>
         <a class="green" href="blog.html">Blog &amp; press</a>
-        <a class="orange" href="client-space.html">Client space</a>
       </nav>
-      <!-- Swap each div for an <img> -->
-      <div class="carousel" tabindex="0" aria-label="Photo gallery">
-        <div>Image 1</div><div>Image 2</div><div>Image 3</div>
+      <!-- Swap each div for an <img>, keeping class="active" on the first -->
+      <div class="slider" aria-label="Photo gallery">
+        <div class="slides">
+          <div class="active">Image 1</div>
+          <div>Image 2</div>
+          <div>Image 3</div>
+        </div>
+        <div class="dots"></div>
       </div>
     </section>
 
     <section class="quotes">
-      <div class="carousel" tabindex="0" aria-label="Client quotes">
-        <blockquote><p>“Nice quote”</p><cite>Person’s name</cite></blockquote>
+      <div class="slider" aria-label="Client quotes">
+        <div class="slides">
+        <blockquote class="active"><p>“Nice quote”</p><cite>Person’s name</cite></blockquote>
         <blockquote><p>“Another nice quote”</p><cite>Person’s name</cite></blockquote>
         <blockquote><p>“A third nice quote”</p><cite>Person’s name</cite></blockquote>
       </div>
+        <div class="dots"></div>
+      </div>
       <div class="socials">
         <!-- Add the real profile URLs -->
-        <a class="circle" href="#" aria-label="Lucy Brinkmann Celebrant on Instagram"></a>
+        <a class="circle" href="#" aria-label="Lucy Brinkmann Celebrant on Instagram">Insta</a>
         <a class="circle" href="#" aria-label="Lucy Brinkmann on Facebook">FB</a>
       </div>
     </section>
