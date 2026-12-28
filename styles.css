@@ -211,3 +211,10 @@ img.thumb { width: 100%; object-fit: cover; }
   .post { grid-template-columns: 1fr; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { .inner { transition: none; } }
+
+/* Phones and upright tablets: landing header keeps its proportions */
+@media (max-width: 640px), (orientation: portrait) {
+  .hero { min-height: 0; aspect-ratio: 3 / 2; }
+  .hero .logo { top: 10px; left: 10px; width: clamp(56px, 12vw, 110px); height: clamp(56px, 12vw, 110px); }
+  .hero h1 { -webkit-text-stroke-width: 3px; }
+}
